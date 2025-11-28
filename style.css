@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  /* CSS HEX - EARTHY TONES */
+  --muted-olive: #adc178ff;
+  --tea-green: #dde5b6ff;
+  --vanilla-cream: #f0ead2ff;
+  --faded-copper: #a98467ff;
+  --ash-brown: #6c584cff;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: var(--vanilla-cream);
+  color: var(--ash-brown);
+}
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 10px;
+}
+header h1 {
+  font-weight: 300;
+}
+.container {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 20px;
+}
+.edit-mode {
+  color: var(--faded-copper);
+}
+.input-container {
+  display: flex;
+  flex-direction: column;
+}
+.form-input {
+  width: 100%;
+  font-size: 18px;
+  margin-bottom: 20px;
+  padding: 10px;
+  border: 1px solid var(--ash-brown);
+  border-radius: 10px;
+  outline: none;
+  background-color: var(--vanilla-cream);
+  color: var(--ash-brown);
+}
+.form-input-filter {
+  margin-top: 20px;
+  width: 100%;
+  font-size: 18px;
+  padding: 10px;
+  background-color: var(--vanilla-cream);
+  border: none;
+  border-bottom: 2px solid var(--ash-brown);
+}
+.btn {
+  background-color: var(--tea-green);
+  color: var(--ash-brown);
+  border: none;
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+  width: 30%;
+  align-self: flex-end;
+}
+.btn:hover {
+  background-color: var(--muted-olive);
+}
+.btn-link {
+  font-size: 18px;
+  background-color: transparent;
+  color: var(--ash-brown);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.btn-clear {
+  margin-top: 20px;
+  width: 100%;
+  font-size: 16px;
+  background-color: transparent;
+  color: var(--ash-brown);
+  border: 1px solid var(--ash-brown);
+  border-radius: 5px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+.btn-clear:hover {
+  background-color: var(--ash-brown);
+  color: var(--vanilla-cream);
+}
+.text-red {
+  color: red;
+}
+.list-container {
+  display: flex;
+  justify-content: center;
+}
+.items {
+  /* list-style: none; */
+  flex: 1;
+  margin-top: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  /* margin-left: 10px; */
+}
+
+.items li {
+  display: flex;
+  justify-content: space-between;
+  width: 45%;
+  border: 1px solid var(--ash-brown);
+  border-radius: 5px;
+  padding: 10px 15px;
+  margin: 0 5px 20px;
+  font-weight: 700;
+}
+@media (max-width: 500px) {
+  .items li {
+    width: 100%;
+  }
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.2/css/all.min.css"
+      integrity="sha512-1sCRPdkRXhBV2PBLUdRb4tMg1w2YPf37qatUFeS7zlBy7jJI8Lf4VHwWfZZfpXtYSLy85pkm9GaYVYMfw5BC1A=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Todo List</title>
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <img src="./images/note.jpeg" />
+        <h1 class="title">To-Do List</h1>
+      </header>
+      <form id="item-form">
+        <div class="input-container">
+          <input
+            type="text"
+            name="item"
+            class="form-input"
+            id="item-input"
+            placeholder="dont be shy.. add some more"
+          />
+          <button type="submit" class="btn">
+            <i class="fa-solid fa-circle-plus"></i> Add New Task
+          </button>
+        </div>
+      </form>
+      <div class="filter">
+        <input
+          type="text"
+          name=""
+          id="filter"
+          class="form-input-filter"
+          placeholder="search"
+        />
+      </div>
+      <div class="list-container">
+        <ul class="items" id="item-list">
+          <!-- here is where will will add items and their corresponding buttons -->
+        </ul>
+      </div>
+      <button id="clear" class="btn-clear">Clear All Items</button>
+    </div>
+    <script src="/script.js"></script>
+  </body>
+</html>
